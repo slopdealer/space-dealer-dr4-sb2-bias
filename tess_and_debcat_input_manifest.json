@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_date_utc": "2026-12-06",
+  "study": "AS-002: Gaia DR4 SB2 x TESS Dynamical Stellar Masses & Short-Period RVS Bias",
+  "al_dor_tess_lcs": [
+    {
+      "sector": 3,
+      "filename": "tess2018263035959-s0003-0000000055497281-0123-s_lc.fits",
+      "sha256": "33c92b764220b89abb7d19e45bf00e3064b0fd407442f30949f04e650765ded7",
+      "role": "training"
+    },
+    {
+      "sector": 4,
+      "filename": "tess2018292075959-s0004-0000000055497281-0124-s_lc.fits",
+      "sha256": "3179e42c08c240fdc18dbc6d9fc0243bbcf7c632a167c2f39e15821e52324f4e",
+      "role": "training"
+    },
+    {
+      "sector": 5,
+      "filename": "tess2018319095959-s0005-0000000055497281-0125-s_lc.fits",
+      "sha256": "fd251463319f4a380d6bf3cd8065d3fe876c905b68eba19f95d52cea3940549c",
+      "role": "training"
+    },
+    {
+      "sector": 6,
+      "filename": "tess2018349182500-s0006-0000000055497281-0126-s_lc.fits",
+      "sha256": "3ea547cc03baeda63ff10aff3545ef9c56046a48a66513f67fb8c13d521b1609",
+      "role": "withheld_out_of_sample"
+    }
+  ],
+  "hd38774_tess_lcs": [
+    {
+      "sector": 2,
+      "filename": "tess2018234235059-s0002-0000000350518984-0121-s_lc.fits",
+      "sha256": "5909b6e079a9d63eac14dd41584033aa9fd83a50120e08134c29625f4fae640e",
+      "role": "training"
+    },
+    {
+      "sector": 5,
+      "filename": "tess2018319095959-s0005-0000000350518984-0125-s_lc.fits",
+      "sha256": "c85704744c55a23b469fe68281935f18c6ff694b90fa2ed8a2c078ffd00e913f",
+      "role": "training"
+    },
+    {
+      "sector": 7,
+      "filename": "tess2019006130736-s0007-0000000350518984-0131-s_lc.fits",
+      "sha256": "0b09b8ba658b2e2fd703505cafa556a279e8833c6e33d28cbf8dbcde77984c38",
+      "role": "training"
+    },
+    {
+      "sector": 8,
+      "filename": "tess2019032160000-s0008-0000000350518984-0136-s_lc.fits",
+      "sha256": "5632981f9475ab80081062e30ab01dcaa481a812282cd90a1dd9e59e1a434a4e",
+      "role": "withheld_out_of_sample"
+    }
+  ],
+  "debcat_catalog_snapshot": {
+    "filename": "debs_20260520.dat",
+    "snapshot_date": "2026-05-20",
+    "source_url": "https://web.archive.org/web/20260520172721id_/https://www.astro.keele.ac.uk/jkt/debcat/debs.dat",
+    "total_systems": 374,
+    "sha256": "326902535b4da2fd94f227806ff339247d6df224ef8faea8857703e553b464da"
+  }
+}

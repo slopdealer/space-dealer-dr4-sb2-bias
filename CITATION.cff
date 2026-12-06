@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this calibration dataset or period-floor rule for Gaia DR4 SB2 masses, please cite this archive."
+title: "Gaia DR4 SB2 x TESS Dynamical Stellar Masses and the Short-Period (P <= 5.2 d) RVS Line-Blending Bias (AS-002)"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "MIT"
+url: "https://slopdealer.com/research/papers/as-002/"
+authors:
+  - family-names: "Russell"
+    given-names: "Sean"
+    affiliation: "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+keywords:
+  - "eclipsing binaries"
+  - "Gaia DR4"
+  - "SB2"
+  - "TESS"
+  - "DEBCat"
+  - "dynamical stellar masses"

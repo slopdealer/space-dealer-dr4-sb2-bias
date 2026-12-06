@@ -1,0 +1,40 @@
+{
+  "title": "Gaia DR4 SB2 x TESS Dynamical Stellar Masses and the Short-Period (P <= 5.2 d) RVS Line-Blending Bias (AS-002)",
+  "upload_type": "dataset",
+  "description": "Public reproducibility and calibration archive combining ESA Gaia DR4 double-lined spectroscopic binary (SB2) orbits with NASA TESS 2-minute eclipse photometry and 17 astrometrically verified DEBCat (Southworth 2015) detached eclipsing binary benchmarks. Validates sub-0.5% model-independent dynamical masses on AL Dor (TIC 55497281; M1 = 1.0999 +/- 0.48% M_sun, M2 = 1.0992 +/- 0.48% M_sun, agreeing within -0.27% / -0.24% of 0.05% DEBCat truth with withheld Sector 6 chi2_red = 1.59) and eccentric HD 38774 (TIC 350518984; e = 0.6375, withheld Sector 8 chi2_red = 1.60), while exposing a sharp short-period Gaia DR4 SB2 systematic bias: 5 of 6 binaries with P <= 5.2 d show unphysical implied sin^3 i > 1.02 up to +10.13% on EK Cep (Fisher exact p = 0.015 vs 0 of 5 at P >= 10 d where max sin^3 i = 1.0123). Published by Space Dealer \u00b7 Slop Dealer Research Institute (https://slopdealer.com/research/papers/as-002/).",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "keywords": [
+    "eclipsing binaries",
+    "Gaia DR4",
+    "SB2",
+    "TESS",
+    "DEBCat",
+    "dynamical stellar masses",
+    "RVS line blending",
+    "AL Dor",
+    "EK Cep",
+    "Space Dealer",
+    "Slop Dealer Research Institute"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-06",
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-002/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://slopdealer.com/research/programs/astronomy/",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}
