@@ -1,4 +1,6 @@
-# Gaia DR4 `SB2` x TESS Dynamical Stellar Masses & Short-Period (`P <= 5.2 d`) Line-Blending Bias
+# Gaia DR4 SB2 orbits with TESS eclipses: AL Dor masses to 0.5 percent and a possible short-period mass bias (AS-002)
+
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 [![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24887362-blue?style=flat-square)](https://zenodo.org/records/24887362)
 [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24887361-0f4c81?style=flat-square)](https://doi.org/10.5281/zenodo.24887361)
@@ -14,8 +16,8 @@
 
 Immediately following the December 2026 ESA Gaia DR4 release, we calibrated Gaia DR4 double-lined spectroscopic binary (`SB2`) orbits combined with NASA TESS 2-minute eclipse photometry against the gold-standard Detached Eclipsing Binary Catalogue (`DEBCat`, Southworth 2015, `374` systems; `17` astrometrically verified precision controls).
 
-- **Sub-`0.3%` model-independent stellar masses at `P >= 10 d`:** Joint Gaia DR4 `SB2` + TESS eclipse modeling of **`AL Dor`** (`P = 14.905 d`, `e = 0.198`) recovers **`M1 = 1.0999 +/- 0.48% M_sun`** and **`M2 = 1.0992 +/- 0.48% M_sun`**, agreeing within **`-0.27%` and `-0.24%`** of `0.05%` `DEBCat` ground truth (`19x` tighter than Gaia DR4 isochrone masses) while validating cleanly on strictly withheld Sector `S6`. On the eccentric single-eclipse binary **`HD 38774`** (`P = 23.922 d`, `e = 0.6375`), joint modeling flags a `~20%` offset against Gaia DR4 isochrone masses (`1.18 / 1.16 M_sun` vs `1.46 / 1.43 M_sun`).
-- **A systematic short-period (`P <= 5.2 d`) Gaia DR4 `SB2` mass-inflation bias:** Across `17` verified `DEBCat` benchmarks, **`5 of 6` (`83.3%`)** short-period binaries (`P <= 5.2 d`) exhibit unphysical implied inclinations **`sin^3 i > 1.02`** (peaking at **`sin^3 i = 1.1013` / `+10.13%`** on `EK Cep` and `q_err = -4.72%` on `ZZ UMa`), compared to **`0 of 5`** at `P >= 10 d` (Fisher exact **`p = 0.0152`**; Mann-Whitney `p = 0.0411`).
+- **AL Dor masses to `0.48%` precision, within `0.3%` of DEBCat:** Joint Gaia DR4 `SB2` + TESS eclipse modeling of **`AL Dor`** (`P = 14.905 d`, `e = 0.198`) recovers **`M1 = 1.0999 +/- 0.48% M_sun`** and **`M2 = 1.0992 +/- 0.48% M_sun`**, agreeing within **`-0.27%` and `-0.24%`** of `0.05%` `DEBCat` ground truth (`19x` tighter than Gaia DR4 isochrone masses) while validating cleanly on strictly withheld Sector `S6`. On the eccentric single-eclipse binary **`HD 38774`** (`P = 23.922 d`, `e = 0.6375`), joint modeling flags a `~20%` offset against Gaia DR4 isochrone masses (`1.18 / 1.16 M_sun` vs `1.46 / 1.43 M_sun`).
+- **A possible short-period Gaia DR4 `SB2` mass bias (post-hoc bins; full-sample rank test `p = 0.35`):** Across `17` verified `DEBCat` benchmarks, **`5 of 6` (`83.3%`)** short-period binaries (`P <= 5.2 d`) exhibit unphysical implied inclinations **`sin^3 i > 1.02`** (peaking at **`sin^3 i = 1.1013` / `+10.13%`** on `EK Cep` and `q_err = -4.72%` on `ZZ UMa`), compared to **`0 of 5`** at `P >= 10 d` (Fisher exact **`p = 0.0152`**; Mann-Whitney `p = 0.0411`).
 - **Practical calibration rule for the Gaia DR4 community:** Require **`P >= 10 d`** when deriving `< 1%` dynamical masses from Gaia DR4 `SB2` orbits, and apply a **`+2%` to `+10%` systematic line-blending warning flag** below `P = 6 d`.
 
 ![Gaia DR4 SB2 x TESS Dynamical Masses and Short-Period Line-Blending Bias](fig1_dr4_sb2_masses_and_bias.png)
@@ -74,3 +76,7 @@ OVERALL_PASS: True | Errors: 0
 3. Direct re-reduction of individual Gaia DR4 epoch RVS spectra remains an open follow-up test to separate rotational broadening from template mismatch.
 
 If you use this archive or calibration rule, please cite `CITATION.cff` (Sean Russell, 2026, Space Dealer, Slop Dealer Research Institute, DOI `10.5281/zenodo.24887362`), alongside `DEBCat` (Southworth 2015), ESA Gaia DR4, and NASA TESS SPOC.
+
+## Acknowledgements
+
+This work uses public data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC); the NASA TESS mission, with data from the Mikulski Archive for Space Telescopes (MAST). Earlier designations and papers for individual objects are credited in the tables and notes above.

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this calibration dataset or period-floor rule for Gaia DR4 SB2 masses, please cite this archive."
-title: "Gaia DR4 SB2 x TESS Dynamical Stellar Masses and the Short-Period (P <= 5.2 d) RVS Line-Blending Bias (AS-002)"
+title: "Gaia DR4 SB2 orbits with TESS eclipses: AL Dor masses to 0.5 percent and a possible short-period mass bias (AS-002)"
 type: dataset
 version: "1.0.0"
 date-released: "2026-12-06"
