@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 SB2 orbits with TESS eclipses: AL Dor masses to 0.5 percent and a possible short-period mass bias (AS-002)",
   "upload_type": "dataset",
-  "description": "Public reproducibility and calibration archive combining ESA Gaia DR4 double-lined spectroscopic binary (SB2) orbits with NASA TESS 2-minute eclipse photometry and 17 astrometrically verified DEBCat (Southworth 2015) detached eclipsing binary benchmarks. Validates sub-0.5% model-independent dynamical masses on AL Dor (TIC 55497281; M1 = 1.0999 +/- 0.48% M_sun, M2 = 1.0992 +/- 0.48% M_sun, agreeing within -0.27% / -0.24% of 0.05% DEBCat truth with withheld Sector 6 chi2_red = 1.59) and eccentric HD 38774 (TIC 350518984; e = 0.6375, withheld Sector 8 chi2_red = 1.60), while exposing a sharp short-period Gaia DR4 SB2 systematic bias: 5 of 6 binaries with P <= 5.2 d show unphysical implied sin^3 i > 1.02 up to +10.13% on EK Cep (Fisher exact p = 0.015 vs 0 of 5 at P >= 10 d where max sin^3 i = 1.0123). Published by Space Dealer \u00b7 Slop Dealer Research Institute (https://slopdealer.com/research/papers/as-002/).",
+  "description": "Combining Gaia DR4 double-lined orbits with TESS eclipses gives AL Dor masses of 1.100 and 1.099 solar masses (0.48 percent errors), within 0.3 percent of the ground-based benchmark, with most of that accuracy coming from the Gaia velocity amplitudes. Among 17 DEBCat benchmark binaries, 7 of 12 with periods under 10 days imply sin^3 i above 1.02 against 0 of 5 at longer periods (one-sided p = 0.04), but a rank test over all 17 finds no significant trend with period (p = 0.35) and several systems fall well below 1, so the data show excess scatter in the Gaia masses rather than an established short-period cliff. The HD 38774 fit returns physically impossible radii, so its masses and the 20 percent offset from isochrone masses are not supported until it is refitted. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-002/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -23,8 +23,8 @@
   ],
   "license": "MIT",
   "access_right": "open",
-  "version": "1.0.0",
-  "publication_date": "2026-12-06",
+  "version": "1.1.0",
+  "publication_date": "2026-12-09",
   "related_identifiers": [
     {
       "identifier": "https://slopdealer.com/research/papers/as-002/",
